@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ufc-001",
+    "title": "하빕 누르마고메도프",
+    "english_name": "Khabib Nurmagomedov",
+    "category": "라이트급",
+    "style": "그래플링, 서브미션",
+    "content": "MMA 통산 29승 0패로 은퇴. UFC에서는 13승 0패. 2022년 UFC 명예의 전당에 선정되었다.",
+    "source": "UFC 공식 홈페이지",
+    "url": "https://www.ufc.com/news/khabib-eagle-nurmagomedov-named-ufc-hall-fame-class-2022"
+  },
+  {
+    "id": "ufc-002",
+    "title": "존 존스",
+    "english_name": "Jon Jones",
+    "category": "라이트헤비급, 헤비급",
+    "style": "레슬링, 주짓수",
+    "content": "UFC 라이트헤비급 및 헤비급 챔피언 경력이 있다. 대학 레슬링 전국 챔피언 경력이 있다.",
+    "source": "UFC 공식 홈페이지",
+    "url": "https://www.ufc.com/athlete/jon-jones"
+  },
+  {
+    "id": "ufc-003",
+    "title": "알렉스 페레이라",
+    "english_name": "Alex Pereira",
+    "category": "미들급, 라이트헤비급",
+    "style": "타격, 킥복싱",
+    "content": "UFC 미들급과 라이트헤비급 챔피언 경력이 있다. 2022년 UFC 281에서 이스라엘 아데산야를 꺾었다.",
+    "source": "UFC 공식 홈페이지",
+    "url": "https://www.ufc.com/news/alex-pereira-career-highlights-journey-belt-middleweight-light-heavyweight-ufc"
+  },
+  {
+    "id": "ufc-004",
+    "title": "맥스 할로웨이",
+    "english_name": "Max Holloway",
+    "category": "페더급",
+    "style": "타격",
+    "content": "2017년 UFC 212에서 조제 알도를 TKO로 이기고 페더급 통합 챔피언이 되었다.",
+    "source": "UFC 공식 홈페이지",
+    "url": "https://www.ufc.com/news/max-holloway-career-highlights-ufc-308-topuria-vs-holloway-abu-dhabi"
+  },
+  {
+    "id": "ufc-005",
+    "title": "이슬람 마카체프",
+    "english_name": "Islam Makhachev",
+    "category": "라이트급",
+    "style": "그래플링, 서브미션",
+    "content": "UFC 라이트급 챔피언 경력이 있다. 2023년 UFC 284에서 알렉산더 볼카노프스키에게 승리했다.",
+    "source": "UFC 공식 홈페이지",
+    "url": "https://www.ufc.com/news/islam-makhachev-ufc-career-highlights-title-wins-best-finishes"
+  },
+  {
+    "id": "ufc-006",
+    "title": "일리아 토푸리아",
+    "english_name": "Ilia Topuria",
+    "category": "페더급",
+    "style": "타격, KO",
+    "content": "2024년 UFC 308에서 맥스 할로웨이를 3라운드 KO로 꺾고 페더급 타이틀을 방어했다.",
+    "source": "UFC 공식 홈페이지",
+    "url": "https://www.ufc.com/athlete/ilia-topuria"
+  }
+]
